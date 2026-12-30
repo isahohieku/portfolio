@@ -217,7 +217,7 @@ export class ProjectService {
       ],
       caseStudy: {
         context:
-          "ApplyPay and Apply Schools shared one engineering team: a payments product and a school-administration platform, built from the same codebase and tooling. ApplyPay's work was mostly integration and payment infrastructure rather than its own screens, which is why the admin screen below is Apply Schools — the product with a public interface to show.",
+          "ApplyPay and Apply Schools shared one engineering team: a payments product and a school-administration platform, built from the same codebase and tooling.",
         // The full list of what Isah did at Aply is on /about. This page
         // carries only what it alone can show: the admin product, and the one
         // measured outcome. It used to restate the /about list word for word.
@@ -244,7 +244,7 @@ export class ProjectService {
       kind: "client",
       role: "Frontend & Mobile Software Engineer at Talk360",
       period: "May 2022 - present",
-      description: "Mobile app for low-cost international calls, with contact management, call history and credit top-up.",
+      description: "Talk360's app for low-cost international calls. I own both halves end to end: the Web Dialer, which I rebuilt as a multi-tenant React monorepo, and the native Android app it runs inside.",
       bgColor: "#162240",
       logo: "assets/projects/logos/talk360.svg",
       logoSize: { width: 84, height: 20 },
@@ -301,7 +301,7 @@ export class ProjectService {
         context:
           "Rotating group savings, where everyone pays in each month and one member takes the pot in turn, is an old habit that has always run on trust and a notebook. Kollo moves it online, alongside target savings for groups working towards a shared goal and fixed, automated and flexible plans for individuals.",
         contribution:
-          "I worked on Kollo as a fullstack engineer, across the frontend and the API. I built everything that faces the public or the operations team. The core savings engine was written by the backend lead.",
+          "I worked on Kollo as a fullstack engineer, across the frontend and the API. The backend lead wrote the core savings engine; I built everything that faces the public or the operations team.",
         contributionPoints: [
           "The public website and its waitlist",
           "The internal admin dashboard",
@@ -469,8 +469,7 @@ export class ProjectService {
         ],
         outcomes: [
           "6k+ npm downloads in the twelve months to November 2026, and 485 in the last month",
-          "15 published releases, currently 2.3.0",
-          "8 stars and 2 forks"
+          "15 published releases, currently 2.3.0"
         ],
         stack: ["Angular", "TypeScript", "npm"]
       }
@@ -483,7 +482,7 @@ export class ProjectService {
       kind: "open-source",
       role: "Sole author",
       license: "MIT",
-      description: "A production-shaped REST API in NestJS and PostgreSQL, with role-based access, Redis caching, S3 uploads and 94% test coverage.",
+      description: "A REST API in NestJS and PostgreSQL, with role-based access, Redis caching, S3 uploads and 94% test coverage.",
       portfolio_url: "https://github.com/isahohieku/contacts-manager",
       bgColor: "#475569",
       logo: null,
@@ -532,7 +531,7 @@ export class ProjectService {
       ],
       caseStudy: {
         context:
-          "Chat over HTTP is stateless, and a model that forgets you between sessions feels less like an assistant than a search box. This is an attempt at the opposite: a stateful AI experience built on stateless protocols.",
+          "Chat over HTTP is stateless, and a model that forgets you between sessions feels less like an assistant than a search box. This does the opposite: a stateful AI experience built on stateless protocols.",
         contribution:
           "Both halves, the Python service and the TypeScript client, across 127 commits.",
         sections: [

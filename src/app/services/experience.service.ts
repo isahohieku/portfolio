@@ -44,9 +44,10 @@ export class ExperienceService {
     'Software engineer building and improving web and mobile products across fintech, ' +
     'SaaS and other product-driven environments. I own architecture, migrations, ' +
     'performance work and user-facing features from development through production, ' +
-    'debug across the stack and through third-party APIs, and improve engineering ' +
-    'workflows with automation and AI-assisted development using tools such as Claude ' +
-    'and Cursor. I work closely with product, design, QA and backend.';
+    'and debug across the stack and through third-party APIs. In my own projects I build ' +
+    'full-stack AI applications with Python, FastAPI and Next.js: a calendar agent that ' +
+    'calls tools over MCP, and a chat assistant with long-term vector memory. I use Claude ' +
+    'and Cursor in my daily work, and work closely with product, design, QA and backend.';
 
   readonly experiences: ExperienceData[] = [
     {
@@ -214,8 +215,9 @@ export class ExperienceService {
       skills: [
         'Node.js',
         'NestJS',
-        'Django',
         'Python',
+        'FastAPI',
+        'Django',
         'GraphQL',
         'RESTful APIs',
         'PostgreSQL',
@@ -232,10 +234,11 @@ export class ExperienceService {
     {
       name: 'AI',
       skills: [
-        'AI-assisted development (Claude, Cursor, Copilot, Antigravity)',
         'OpenAI API',
         'LangChain',
-        'MCP'
+        'MCP',
+        'ChromaDB',
+        'AI-assisted development (Claude, Cursor, Copilot, Antigravity)'
       ]
     },
     {

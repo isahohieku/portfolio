@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <!--
   Source of public/Isah Ohieku - Resume.pdf. Every line is restated from
-  ExperienceService and the Talk360 impact case studies, so the PDF and the
+  ExperienceService, the Talk360 impact case studies and the two AI project
+  case studies in ProjectService, so the PDF and the
   site tell one story; change the site first, then this file. Regenerate with:
 
   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
@@ -26,7 +27,9 @@
   .contact span + span::before { content: "·"; margin: 0 7px; color: #9ca3af; }
   h2 { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 8.4pt; letter-spacing: 0.14em; text-transform: uppercase; color: #111827; border-bottom: 1px solid #d1d5db; padding-bottom: 3px; margin: 16px 0 8px; }
   p { margin: 0; }
-  .role { margin-bottom: 11px; break-inside: avoid-page; }
+  .role { margin-bottom: 11px; }
+  .role-head, h2 { break-after: avoid-page; }
+  li, .row { break-inside: avoid-page; }
   .role-head { display: flex; justify-content: space-between; align-items: baseline; }
   .role-title { font-weight: 700; font-size: 10.4pt; color: #111827; }
   .meta { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-size: 8.4pt; color: #4b5563; white-space: nowrap; }
@@ -51,7 +54,7 @@
 </header>
 
 <h2>Professional summary</h2>
-<p>Software engineer with 8+ years building and improving web and mobile products across fintech, SaaS and other product-driven environments. I own architecture, migrations, performance work and user-facing features from development through production, debug across the stack and through third-party APIs, and improve engineering workflows with automation and AI-assisted development using tools such as Claude and Cursor. I work closely with product, design, QA and backend.</p>
+<p>Software engineer with 8+ years building and improving web and mobile products across fintech, SaaS and other product-driven environments. I own architecture, migrations, performance work and user-facing features from development through production, and debug across the stack and through third-party APIs. In my own projects I build full-stack AI applications with Python, FastAPI and Next.js: a calendar agent that calls tools over MCP, and a chat assistant with long-term vector memory. I use Claude and Cursor in my daily work, and work closely with product, design, QA and backend.</p>
 
 <h2>Professional experience</h2>
 
@@ -108,6 +111,25 @@
   </ul>
 </div>
 
+<h2>AI projects</h2>
+<div class="role">
+  <div class="role-head"><span class="role-title">Calendar Guardian</span><span class="meta">Jul 2026 – Oct 2026 · <a class="cert-link" href="https://github.com/isahohieku/calendar-guardian">GitHub</a></span></div>
+  <p class="scope">An AI agent that finds calendar conflicts and drafts the email to reschedule. Sole author. Python, FastAPI, PostgreSQL, Redis, OpenAI, MCP, Next.js.</p>
+  <ul>
+    <li>Built rule-based conflict detection that runs first, so the model is involved only once a conflict exists.</li>
+    <li>Connected Jira, Confluence, Slack and custom MCP servers over OAuth 2.1, with at most four tool calls per draft, a timeout on each and every call shown to the user.</li>
+    <li>Kept automatic sending opt-in and gated by a confidence threshold; conflicts less than 24 hours away always wait for a person, and tools not marked read-only start switched off.</li>
+  </ul>
+</div>
+<div class="role">
+  <div class="role-head"><span class="role-title">Advanced Chatbot with Memory</span><span class="meta"><a class="cert-link" href="https://github.com/isahohieku/advance-chatbot">GitHub</a></span></div>
+  <p class="scope">A full-stack chat platform that keeps context across sessions. Python, FastAPI, LangChain, ChromaDB, PostgreSQL, Next.js.</p>
+  <ul>
+    <li>Combined conversation history in PostgreSQL with vector recall in ChromaDB, filtered per user, so context carries across sessions.</li>
+    <li>Supported OpenAI, Anthropic and local Ollama chat models, selectable per conversation.</li>
+  </ul>
+</div>
+
 <h2>Education</h2>
 <div class="row"><span><b>Ahmadu Bello University</b> · MBA, Business Administration Management</span><span class="meta">Jan 2019 – paused</span></div>
 <div class="row"><span><b>Ahmadu Bello University</b> · B.Eng., Electrical and Electronics Engineering</span><span class="meta">Jan 2011 – Dec 2016</span></div>
@@ -116,9 +138,9 @@
 <div class="skills">
   <p><b>Frontend:</b> Angular, React, Vue.js, Next.js, TypeScript, JavaScript, Micro-frontend, GSAP</p>
   <p><b>Styling &amp; UI:</b> SCSS, Tailwind CSS, Angular Material, Material UI</p>
-  <p><b>Backend &amp; data:</b> Node.js, NestJS, Django, Python, GraphQL, RESTful APIs, PostgreSQL, MySQL, MongoDB, Redis, WebSocket / Socket.IO</p>
+  <p><b>Backend &amp; data:</b> Node.js, NestJS, Python, FastAPI, Django, GraphQL, RESTful APIs, PostgreSQL, MySQL, MongoDB, Redis, WebSocket / Socket.IO</p>
   <p><b>Mobile:</b> Kotlin, Jetpack Compose</p>
-  <p><b>AI:</b> AI-assisted development (Claude, Cursor, Copilot, Antigravity), OpenAI API, LangChain, MCP</p>
+  <p><b>AI:</b> OpenAI API, LangChain, MCP, ChromaDB, AI-assisted development (Claude, Cursor, Copilot, Antigravity)</p>
   <p><b>Testing &amp; quality:</b> Jest, Jasmine, Cypress, Lighthouse</p>
   <p><b>Cloud &amp; DevOps:</b> AWS, AWS S3, Docker, CI/CD, GitHub Actions, CircleCI, Heroku, Webpack, Cloudinary</p>
   <p><b>Practice:</b> Product architecture and scalable system design, API design and microservices, payment platform development and integration, web performance optimisation, accessibility (WCAG), Agile/Scrum, JIRA</p>

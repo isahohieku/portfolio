@@ -537,11 +537,11 @@ export class ProjectService {
         sections: [
           {
             heading: "Two kinds of memory",
-            body: "Structured history lives in PostgreSQL through SQLAlchemy, with Alembic migrations. Long-term recall lives in ChromaDB as vectors, so context survives across sessions rather than only within one. LangChain orchestrates retrieval and context injection over whichever provider is configured (OpenAI, Anthropic, or Ollama running locally), and responses stream to the client over server-sent events."
+            body: "Structured history lives in PostgreSQL through SQLAlchemy, with Alembic migrations. Long-term recall lives in ChromaDB as vectors, so context survives across sessions rather than only within one. LangChain handles retrieval, and the memories it finds are added to the prompt. Each conversation can use a different chat model, from OpenAI, Anthropic, or Ollama running locally."
           },
           {
-            heading: "Treated as something that would be attacked",
-            body: "Session auth over HTTP-only cookies with optional JWT, Argon2id password hashing, TOTP two-factor, rate limiting on sensitive endpoints, lockout after five failed attempts, audit logging for security-relevant actions, and HSTS, CSP and X-Frame-Options set at the edge of the app."
+            heading: "Memory kept separate per user",
+            body: "Conversation requests are checked against a session stored in the database, conversations load only for the account that owns them, and vector recall is filtered by user. The API also sets HSTS, CSP and X-Frame-Options headers on its responses."
           }
         ],
         stack: ["Python", "FastAPI", "LangChain", "ChromaDB", "PostgreSQL", "Next.js", "React", "Docker"]
@@ -631,7 +631,7 @@ export class ProjectService {
           },
           {
             heading: "An agent kept on a short lead",
-            body: "Autopilot sends resolutions on its own only for low-severity conflicts; critical ones always wait for a person. ARQ workers do the detection in the background and broadcast over Redis pub/sub to an authenticated WebSocket, so the dashboard updates without a refresh. OAuth tokens are encrypted at rest with AES-256-GCM, sign-in identity comes from the provider rather than the caller, and MCP servers on private networks are refused."
+            body: "Autopilot is off by default. Once switched on, it sends a resolution only when the model's confidence clears the user's threshold, and conflicts less than 24 hours away always wait for a person. ARQ workers do the detection in the background and broadcast over Redis pub/sub to an authenticated WebSocket, so the dashboard updates without a refresh. OAuth tokens are encrypted at rest with AES-256-GCM, sign-in identity comes from the provider rather than the caller, and MCP servers on private networks are refused."
           }
         ],
         stack: ["Python", "FastAPI", "PostgreSQL", "Redis", "ARQ", "OpenAI", "MCP", "Next.js", "Tailwind CSS", "Docker"]

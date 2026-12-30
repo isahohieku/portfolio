@@ -128,7 +128,7 @@ export class LandingComponent {
   /**
    * The hero's three figures: leverage, reach and one product result. The
    * evidence band below does not repeat them; it carries the figures behind
-   * them instead, and its sourcing sentence covers both.
+   * them instead.
    *
    * "4 apps" is wider than the 14+ migrated screens in the band: two products
    * migrated to the shared component library, while the other two consume

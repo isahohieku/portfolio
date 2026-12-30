@@ -130,8 +130,7 @@
             the fold on every screen, so a visit that never scrolls left with
             one number. Kept quiet on purpose: body-weight values on a
             hairline, not yellow display numbers, so they read as facts under
-            the sentence. The band below does not repeat them; it carries the
-            figures behind them, and its sourcing sentence covers both.
+            the sentence. The band below does not repeat them; it carries the figures behind them.
           -->
           <dl class="mt-4 grid max-w-[34rem] grid-cols-3 gap-4 border-t border-subtle pt-5 sm:gap-8">
             @for (receipt of heroReceipts; track receipt.label) {
@@ -174,8 +173,8 @@
 
   Its heading used to be sr-only, which gave a screen-reader user a better
   experience than a sighted skimmer: four yellow numbers arriving with nothing
-  to say what they were or that they had been audited. The heading is visible
-  now, and the sourcing sentence is stated rather than implied.
+  to say what they were. The heading is visible now, and the sentence under
+  it says whose results they are.
 
   The band is its own surface instead of a card on a near-identical one — the
   old card was #f9f9f9 on #ffffff, 1.05:1, held up entirely by an 8%-alpha
@@ -189,8 +188,7 @@
   <div class="flex max-w-prose flex-col gap-3">
     <h2 id="evidence-heading" class="io-heading-lg text-heading" appSplitReveal>Talk360, in numbers</h2>
     <p class="io-body-md max-w-[66ch] text-muted" appLineReveal [lineRevealDelay]="180">
-      These figures, and the ones above, come from a release record, read in
-      September 2026, or from Talk360 directly, confirmed in November 2026.
+      Results from the design system I initiated and the sign-up flow I redesigned.
     </p>
   </div>
 
@@ -265,9 +263,7 @@
       Engineering beyond the codebase
     </h2>
     <p class="io-body-lg max-w-prose text-muted" appLineReveal [lineRevealDelay]="180">
-      The most meaningful engineering work isn&rsquo;t always the feature shipped —
-      it&rsquo;s how much better a system or team becomes because of a decision made.
-      Three of those decisions, at Talk360.
+      Three decisions I drove at Talk360 that changed how its products are built.
     </p>
   </div>
 
@@ -364,19 +360,18 @@
   What's next — a direction, not a slogan.
 
   PRODUCT.md leaves positioning deliberately open: no differentiating claim
-  is asserted in place of evidence. This isn't one either — it says what kind
-  of problem he's drawn to, stated once, in his own words, between the
+  is asserted in place of evidence. This says what kind
+  of problem he does his best work on, stated once, in wording he approved, between the
   career history that supports it and the contact section that follows. Staff
   roles are evaluated as much on the problems someone takes on next as on the
   ones already solved, and nothing above the fold says so.
 -->
 <app-section labelledBy="direction-heading" surface="border-t border-subtle bg-surface-minimal">
   <div class="flex flex-col gap-4 border-l-4 border-brand-moderate py-1 pl-6 sm:pl-8" appReveal>
-    <p id="direction-heading" class="io-label text-brand-text">What I&rsquo;m drawn to</p>
+    <p id="direction-heading" class="io-label text-brand-text">What I do best</p>
     <p class="io-heading-md max-w-[42ch] text-heading [text-wrap:balance]">
-      I enjoy working on challenges that sit between product architecture, platform engineering, and developer
-      experience. I focus on building solid foundations that help products grow, give teams the freedom to work
-      independently, and keep systems easy to maintain as they become more complex.
+      I work where product architecture, platform engineering and developer experience meet. I build
+      foundations that let teams move independently.
     </p>
   </div>
 </app-section>
@@ -400,7 +395,7 @@
             Got something to build?
           </h2>
           <p class="io-body-lg text-muted" appLineReveal [lineRevealDelay]="180">
-            Tell me what you&rsquo;re working on and I&rsquo;ll reply.
+            Tell me what you&rsquo;re working on and where you need help.
           </p>
         </div>
 

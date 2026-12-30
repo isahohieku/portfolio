@@ -62,6 +62,9 @@ export class ExperienceService {
         'Drove a shared design system, a commerce platform and the Embedded architecture across Talk360\'s web apps, alongside feature delivery and incident response.',
       accomplishments: [
         'Shipped the redesigned country-selection and segmentation release, which more than doubled daily sign-ups from about 500 to 1,100+; the flow now carries 2k+ a day',
+        'Initiated a shared design system: a design-token package now used by four apps and a 23-component library used across 14+ screens in two products, with a CI lint rule blocking reintroduction of legacy components',
+        'Proposed and built a shared commerce package and its integration contract; it backs both the rebuilt website and the existing shop, and the website launch shipped on schedule against it',
+        'Proposed the multi-tenant architecture and native-SDK bootstrapping flow for the Embedded platform; the proposal was approved, built and is live in production',
         'Built self-service receipt automation in Marketplace v1.12.0 (PDF request, poll and preview over the native host bridge), projected to cut manual support receipt requests from ~65 to ~5 a month',
         'Owned the rate calculator end to end, migrating it from Vue to React with backward compatibility and building a Next.js validation app for the new marketing site',
         'Standardised and documented data-cy E2E tags as one source of truth for QA and Engineering, and added Jest/Cypress coverage for analytics events to stop silent tracking regressions',
@@ -139,7 +142,7 @@ export class ExperienceService {
         'Built real-time bidding, product tours, chat, social sharing and payment gateway integrations',
         'Over the same period, user engagement on the platform grew by over 50% and revenue by 35%',
         'Raised the Lighthouse performance score by 30% through PWA and SSR implementation',
-        'Helped carry the company to the finals of the Earth Tech competition',
+        'Reached the Earth Tech competition finals as part of the founding team',
         'Represented the company at YC Startup School',
         'Held the experience consistent across browsers through cross-browser compatibility testing'
       ],
